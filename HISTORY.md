@@ -1,6 +1,6 @@
 # Seestar Firmware Version History
 
-_Generated 2027-01-01T15:08:43.150929+00:00 — do not edit, produced by `scripts/report.py`._
+_Generated 2027-01-02T13:53:37.597657+00:00 — do not edit, produced by `scripts/report.py`._
 
 Reconstructed from the `assets/iscope` / `assets/iscope_64` signed firmware
 bundles embedded in every historical Seestar Android app release (APKPure).
